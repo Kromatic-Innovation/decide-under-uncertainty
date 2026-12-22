@@ -1,0 +1,15 @@
+{
+  "name": "decide-under-uncertainty",
+  "description": "Skills for making decisions that rest on uncertain numbers.",
+  "owner": {
+    "name": "Kromatic",
+    "email": "innovate@kromatic.com"
+  },
+  "plugins": [
+    {
+      "name": "decide-under-uncertainty",
+      "source": "./",
+      "description": "Two skills that turn a plan built on guessed numbers into odds."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "decide-under-uncertainty",
+  "version": "0.1.0",
+  "description": "Two skills that turn a plan built on guessed numbers into odds.",
+  "author": {
+    "name": "Kromatic",
+    "email": "innovate@kromatic.com",
+    "url": "https://kromatic.com"
+  },
+  "repository": "https://github.com/Kromatic-Innovation/decide-under-uncertainty",
+  "license": "Apache-2.0"
+}

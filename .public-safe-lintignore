@@ -1,0 +1,3 @@
+# Read by a public-safety scan run before release.
+# The README gives install paths under the reader's own home directory.
+tilde-rooted-path README.md
